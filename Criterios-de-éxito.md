@@ -1,1 +1,4 @@
-a
+- Software capaz de leer archivos DICOM 
+- Software capaz de realizar búsqueda personalizada 
+- Software capaz de mostrar información de la cabecera DICOM para el cliente 
+- Software intuitivo 
