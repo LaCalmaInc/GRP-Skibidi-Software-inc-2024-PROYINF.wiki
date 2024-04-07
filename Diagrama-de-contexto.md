@@ -1,1 +1,1 @@
-![image](https://github.com/LaCalmaInc/GRP-Analysis-Enjoyers-2024-PROYINF/assets/87198733/5fb30dcd-bbf4-44e2-b93d-c8bb4c3e4ec8)
+![image](https://github.com/LaCalmaInc/GRP-Analysis-Enjoyers-2024-PROYINF/assets/87198733/bdab721d-9454-4cf4-a187-cf5a08c2124f)
