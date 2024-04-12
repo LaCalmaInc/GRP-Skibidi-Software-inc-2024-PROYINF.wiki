@@ -1,6 +1,5 @@
 Welcome to the GRP-Analysis-Enjoyers-2024-PROYINF wiki!
 
 * [Objetivos y criterios de éxito](Objetivos-y-Criterios-de-Éxito)
-* [Actores relevantes](Actores-relevantes)
-* [Diagrama de contexto](Diagrama-de-contexto)
+* [Actores relevantes y diagrama de contexto](Actores relevantes y Diagrama de contexto)
 * [Modelo de dominio](Modelo-de-dominio)
