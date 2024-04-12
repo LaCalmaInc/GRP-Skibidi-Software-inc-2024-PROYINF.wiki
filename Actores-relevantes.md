@@ -1,1 +1,0 @@
-- Médicos radiólogos (médicos encargados de usar softwares de visualización de imágenes) 
