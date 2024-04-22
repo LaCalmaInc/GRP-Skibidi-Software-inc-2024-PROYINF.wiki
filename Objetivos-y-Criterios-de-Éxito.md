@@ -1,5 +1,6 @@
 ## Objetivos principales
-- Hacer un software capaz de leer los archivos DICOM, mostrar su cabecera e incorporar un buscador.
+- Hacer un software capaz de leer los archivos DICOM, mostrar su cabecera e incorporar un buscador para que los médicos radiólogos usuarios del software puedan encontrar los datos de interés con mas facilidad.
+- Manejar archivos de imagenología
 - Desarrollar el software de forma asequible para el cliente. 
 
 ## Criterios de Éxito
