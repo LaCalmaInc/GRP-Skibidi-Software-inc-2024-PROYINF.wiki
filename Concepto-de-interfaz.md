@@ -4,7 +4,7 @@
 
 # Actualizacion 15/05/2024
 
-- Se ha descartado este diseño de interfaz, ya que se produjo un cambio en el diseño fisico, colores y fuentes para esta, ademas de la decision de usar 
+- Se ha descartado este diseño de interfaz, ya que se produjo un cambio en el diseño fisico, colores y fuentes, ademas de la decision de usar 
 bootstrap 5 para el diseño Front-End.
 
 
