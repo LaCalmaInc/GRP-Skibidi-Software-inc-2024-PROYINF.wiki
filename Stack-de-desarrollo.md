@@ -20,7 +20,9 @@ Estaremos trabajando con python versiones entre la 3.11 y 3.12.1 esto porque Dja
   Instalar crispy forms: ``pip install django-crispy-forms``
 
   Instalar bootstrap: ``pip install crispy-bootstrap5``
+
   Instalar pillow: ``pip install Pillow``
+
   Instalar numpy: ``pip install numpy`` (aunque por el momento no se ocupa para nada)
 
 Luego de tener todo instalado ejecutar el siguiente comando en la terminal:
