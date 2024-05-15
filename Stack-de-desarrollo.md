@@ -15,7 +15,7 @@ Estaremos trabajando con python versiones entre la 3.11 y 3.12.1 esto porque Dja
   ![image](https://github.com/LaCalmaInc/GRP-Analysis-Enjoyers-2024-PROYINF/assets/91389965/e97b0546-fcbd-4b86-8e45-5a63afc1da4c)
 
 
-  Instalar la libreria pydicom: ``pip install pydicom``
+  Instalar la libreria pydicom: ``pip install pydicom``\n
   Instalar crispy forms: ``pip install django-crispy-forms``
   Instalar bootstrap: ``pip install crispy-bootstrap5``
   Instalar pillow: ``pip install Pillow``
