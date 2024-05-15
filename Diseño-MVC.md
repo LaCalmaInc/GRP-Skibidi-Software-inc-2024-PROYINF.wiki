@@ -7,7 +7,7 @@ Escenarios relevantes:
 - Solicitud y procesamiento de archivos DICOM
 - Carga y procesamiento de archivos DICOM
 
-# Diagramas:
+# Diagramas
 
 Solicitud
 
