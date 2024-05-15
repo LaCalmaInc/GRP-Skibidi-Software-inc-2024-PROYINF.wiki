@@ -4,4 +4,4 @@ Welcome to the GRP-Analysis-Enjoyers-2024-PROYINF wiki!
 * [Actores relevantes y diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
 * [Modelo de dominio](Modelo-de-dominio)
 * [Concepto de interfaz](Concepto-de-interfaz)
-* [Diagrama de secuencia](Diagrama-de-secuencia)
+* [Diagrama de secuencia](Diagramas-de-secuencia)
