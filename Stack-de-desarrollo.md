@@ -46,5 +46,13 @@ con solo la dirección tendremos el siguiente mensaje:
 
 en el cual ahí mismo nos indica cuales son las urls a las que se pueden acceder.
 
+# Posibles Errores
+
+![WhatsApp Image 2024-05-12 at 17 38 38_073c8981](https://github.com/LaCalmaInc/GRP-Analysis-Enjoyers-2024-PROYINF/assets/87198733/8c83fe56-cee4-45fc-b9e2-0c51d3de197a)
+
+Este error representa que la base de datos no tiene las tablas sincronizadas con el MVC, para solucionarlo hay que ejecutar los siguientes comandos:
+
+- python manage.py makemigrations
+- python manage.py migrate
 
 
