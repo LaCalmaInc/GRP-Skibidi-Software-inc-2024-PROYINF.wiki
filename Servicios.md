@@ -1,4 +1,8 @@
-Para este proyecto, se utilizará la API DICOMWeb
+Para este proyecto, no se utilizo ninguna API pero proponemos la siguiente para cumplir con los objetivos propuestos: **API DICOMWeb**
+
+¿Por que no implementamos la API?
+
+Cuando descubrimos la API ya teníamos listo casi todo el proyecto, además de que se necesita una cuenta de microsoft azure (de paga) para usarla.
 
 ## Requisitos Previos
 
