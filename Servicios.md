@@ -5,3 +5,9 @@ Para este proyecto, se utilizará la API DICOMWeb
 Para empezar, se debe tener instalados los siguientes paquetes de Python:
 - `requests`: Para realizar solicitudes HTTP.
 - `pydicom`: Para manipular archivos DICOM.
+
+## Usos
+
+- Esta API nos permite recuperar múltiples exámenes de un paciente dado su nombre o la id del estudio, para poder obtener todas las imágenes y también nos permite mostrar varias imágenes a la vez, para que el medico pueda observar la evolución del paciente con respecto al tiempo.
+- DICOMWeb también entrega un fácil manejo de las bases de dato donde se encuentran los archivos DCM, permitiendo un sencillo almacenamiento en la BD del servidor que se esté utilizando con el método POST.
+- Finalmente, esta API nos permite recuperar imágenes que cumplen con datos específicos del paciente al utilizar el método GET, permitiendo realizar una búsqueda por filtros como el RUT del paciente, maquinaria, fecha del examen, entre otros.
