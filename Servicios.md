@@ -13,4 +13,4 @@ Para empezar, se debe tener instalados los siguientes paquetes de Python:
 - Finalmente, esta API nos permite recuperar imágenes que cumplen con datos específicos del paciente al utilizar el método GET, permitiendo realizar una búsqueda por filtros como el RUT del paciente, maquinaria, fecha del examen, entre otros.
 
 ## Conclusión
-Los usos descritos anteriormente son unas pocas solicitudes que se le pueden hacer a esta API, principalmente para ayudar con poder concretar lo solicitado por el cliente a través de las historias de usuarios.
+Los usos descritos anteriormente son unas pocas solicitudes que se le pueden hacer a esta API, principalmente para ayudar con poder concretar lo solicitado por el cliente a través de las historias de usuarios entregadas para el proyecto.
