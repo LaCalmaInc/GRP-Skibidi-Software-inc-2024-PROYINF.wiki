@@ -1,0 +1,1 @@
+Para este proyecto, se utilizará la API DICOMWeb
