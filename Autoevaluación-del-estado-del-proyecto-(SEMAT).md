@@ -1,12 +1,12 @@
-* Oportunidad:
-
-![image](https://github.com/user-attachments/assets/d76b30f3-d035-4306-a3bc-7046931d8a3c)
-![image](https://github.com/user-attachments/assets/5f7b5189-4621-4274-af47-91a8e204b615)
-
 * Interesado:
 
 ![image](https://github.com/user-attachments/assets/e77cc89f-da66-4232-99ec-98d498fefbbb)
 ![image](https://github.com/user-attachments/assets/6c7d6bea-8fc7-43eb-b1ff-26dc9893e1a6)
+
+* Oportunidad:
+
+![image](https://github.com/user-attachments/assets/d76b30f3-d035-4306-a3bc-7046931d8a3c)
+![image](https://github.com/user-attachments/assets/5f7b5189-4621-4274-af47-91a8e204b615)
 
 * Requisitos:
 
