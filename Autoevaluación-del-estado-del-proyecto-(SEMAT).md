@@ -24,6 +24,6 @@
 
 * Forma de trabajo:
 
-![image](https://github.com/user-attachments/assets/4f06b0ae-2fb7-4f6a-9526-dec8111b03ad)
+![image](https://github.com/user-attachments/assets/77e73346-ff1b-4b85-af8c-b7f1ce1b5ae3)
 
 
