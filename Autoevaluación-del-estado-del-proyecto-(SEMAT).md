@@ -4,6 +4,9 @@
 
 ![image](https://github.com/user-attachments/assets/e1aae31f-2d74-46b8-b4bf-6d8efac63ffb)
 
+![image](https://github.com/user-attachments/assets/467db63c-3ef5-4be6-88d6-6e9e494578f6)
+
+
 
 * Oportunidad:
 
