@@ -6,7 +6,7 @@
 
 * Sistema de Software:
 
-*Trabajo:
+* Trabajo:
 
 * Equipo:
 
