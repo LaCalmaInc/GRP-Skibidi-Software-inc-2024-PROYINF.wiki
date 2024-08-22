@@ -1,16 +1,29 @@
 * Oportunidad:
+![image](https://github.com/user-attachments/assets/d76b30f3-d035-4306-a3bc-7046931d8a3c)
+![image](https://github.com/user-attachments/assets/5f7b5189-4621-4274-af47-91a8e204b615)
+
+* Interesado:
 ![image](https://github.com/user-attachments/assets/e77cc89f-da66-4232-99ec-98d498fefbbb)
 ![image](https://github.com/user-attachments/assets/6c7d6bea-8fc7-43eb-b1ff-26dc9893e1a6)
 
-
-* Interesado:
-
 * Requisitos:
+![image](https://github.com/user-attachments/assets/3a440b00-e550-4bc3-995b-f91628f1071f)
+![image](https://github.com/user-attachments/assets/f151fc33-90f3-4285-ae4b-5f8ceeef6f7b)
+![image](https://github.com/user-attachments/assets/a397852a-112d-400a-a976-c7cdcf01a3a7)
+
 
 * Sistema de Software:
+![image](https://github.com/user-attachments/assets/91d1dd4e-be3c-45ab-90ec-51a3aeac11cd)
+![image](https://github.com/user-attachments/assets/7009a384-4150-40ee-bf36-a5ecc4cc15ac)
 
 * Trabajo:
+![image](https://github.com/user-attachments/assets/a8468c1b-d970-4201-a146-dcd7d1d4d5d2)
+![image](https://github.com/user-attachments/assets/d8d4ebe8-5492-40e5-a4db-be693935902a)
 
 * Equipo:
+![image](https://github.com/user-attachments/assets/91dde7a9-6ff8-4106-b20a-826ee05be9d8)
+![image](https://github.com/user-attachments/assets/b1f59a03-33b4-4534-beac-1c02a78ec1bf)
 
 * Forma de trabajo:
+![image](https://github.com/user-attachments/assets/ea67a5dd-7c24-4b5f-a314-dc256033e3cd)
+![image](https://github.com/user-attachments/assets/9ef94409-649a-46da-9470-caaf79862fa8)
