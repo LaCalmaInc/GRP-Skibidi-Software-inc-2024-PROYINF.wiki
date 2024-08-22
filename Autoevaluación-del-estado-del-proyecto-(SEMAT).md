@@ -2,6 +2,9 @@
 
 ![image](https://github.com/user-attachments/assets/4dedd4e3-89b6-4a99-8784-2091a1b41e4e)
 
+![image](https://github.com/user-attachments/assets/e1aae31f-2d74-46b8-b4bf-6d8efac63ffb)
+
+
 * Oportunidad:
 
 ![image](https://github.com/user-attachments/assets/d76b30f3-d035-4306-a3bc-7046931d8a3c)
