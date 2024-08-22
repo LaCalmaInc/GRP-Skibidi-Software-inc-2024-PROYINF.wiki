@@ -11,7 +11,7 @@
 * Requisitos:
 
 ![image](https://github.com/user-attachments/assets/3a440b00-e550-4bc3-995b-f91628f1071f)
-![image](https://github.com/user-attachments/assets/f151fc33-90f3-4285-ae4b-5f8ceeef6f7b)
+![image](https://github.com/user-attachments/assets/198f52b8-ea44-4148-b66c-db625a95cfda)
 ![image](https://github.com/user-attachments/assets/a397852a-112d-400a-a976-c7cdcf01a3a7)
 
 
