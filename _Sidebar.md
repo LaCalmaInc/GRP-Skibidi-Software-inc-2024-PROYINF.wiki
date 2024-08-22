@@ -1,15 +1,22 @@
 ## Hitos 2024-1
-* [Objetivos y criterios de éxito](Objetivos-y-Criterios-de-Éxito)
-* [Actores relevantes y diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
-* [Modelo de dominio](Modelo-de-dominio)
-* [Concepto de interfaz](Concepto-de-interfaz)
-* [Diagramas de secuencia](Diagramas-de-secuencia)
-* [Diseño MVC](Diseño-MVC)
-* [Servicios](Servicios)
-* [Resultados Finales](Resultados-finales)
+[Objetivos y criterios de éxito](Objetivos-y-Criterios-de-Éxito)
+
+[Actores relevantes y diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
+
+[Modelo de dominio](Modelo-de-dominio)
+
+[Concepto de interfaz](Concepto-de-interfaz)
+
+[Diagramas de secuencia](Diagramas-de-secuencia)
+
+[Diseño MVC](Diseño-MVC)
+
+[Servicios](Servicios)
+
+[Resultados Finales](Resultados-finales)
 
 ## Instalacion
-* [Stack de desarrollo](Stack-de-desarrollo)
+[Stack de desarrollo](Stack-de-desarrollo)
 
 ## Hitos 2024-2
-* [Autoevaluación del proyecto basada en SEMAT](Autoevaluación-del-estado-del-proyecto-(SEMAT))
+[Autoevaluación del proyecto basada en SEMAT](Autoevaluación-del-estado-del-proyecto-(SEMAT))
