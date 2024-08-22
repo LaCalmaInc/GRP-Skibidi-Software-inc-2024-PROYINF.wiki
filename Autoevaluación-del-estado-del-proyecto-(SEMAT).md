@@ -1,6 +1,6 @@
 * Interesado:
 
-![image](https://github.com/user-attachments/assets/03bdbbd6-784e-47d8-aa25-38d08947aa7e)
+![image](https://github.com/user-attachments/assets/4dedd4e3-89b6-4a99-8784-2091a1b41e4e)
 
 * Oportunidad:
 
