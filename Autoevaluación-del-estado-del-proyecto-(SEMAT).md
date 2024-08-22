@@ -33,4 +33,4 @@
 * Forma de trabajo:
 
 ![image](https://github.com/user-attachments/assets/ea67a5dd-7c24-4b5f-a314-dc256033e3cd)
-![image](https://github.com/user-attachments/assets/9ef94409-649a-46da-9470-caaf79862fa8)
+![image](https://github.com/user-attachments/assets/587ff367-fc55-4065-8d57-a418520d48e5)
