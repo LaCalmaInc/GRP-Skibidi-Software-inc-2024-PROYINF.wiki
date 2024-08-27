@@ -20,3 +20,5 @@
 
 ## Hitos 2024-2
 [Autoevaluación del proyecto basada en SEMAT](Autoevaluación-del-estado-del-proyecto-(SEMAT))
+
+[Análisis de Riesgos](Análisis-de-Riesgos)
