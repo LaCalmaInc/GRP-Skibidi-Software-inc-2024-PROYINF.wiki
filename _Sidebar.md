@@ -19,6 +19,6 @@
 [Stack de desarrollo](Stack-de-desarrollo)
 
 ## Hitos 2024-2
-[Autoevaluación del proyecto basada en SEMAT](Autoevaluación-del-estado-del-proyecto-(SEMAT))
+[Autoevaluación del proyecto basada en SEMAT](Autoevaluación-del-estado-del-proyecto-(SEMAT)-y-Alphas-prioritarios)
 
 [Análisis de Riesgos](Análisis-de-Riesgos)
