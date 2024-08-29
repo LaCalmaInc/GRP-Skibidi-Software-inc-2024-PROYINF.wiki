@@ -32,7 +32,6 @@
   *  Medidas concretas y operacionales: Reunirnos con el cliente para recibir feedback sobre el software e ir corrigiendo iterativante los requerimientos no cumplidos hasta este punto
 
 - Forma de trabajo: Esta etapa es fundamental para identificar patrones eficaces e ineficaces al momento de resolver los requerimientos establecidos en el punto anterior. A medida que el equipo recopila datos sobre el desempeño, se puede utilizar para optimizar la coordinación entre los miembros, estandarizando el proceso de desarrollo.
-
  * Medidas concretas y operacionales:  Implementar revisiones periódicas del proceso de trabajo, incluyendo la evaluación de metodologías, herramientas y prácticas adoptadas, permite identificar áreas de mejora y asegurar que el equipo esté operando de manera efectiva.
 
 
