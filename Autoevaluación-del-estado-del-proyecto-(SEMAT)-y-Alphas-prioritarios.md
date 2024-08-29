@@ -27,7 +27,7 @@
 ![image](https://github.com/user-attachments/assets/77e73346-ff1b-4b85-af8c-b7f1ce1b5ae3)
 
 
-Alphas seleccionados:
+* Alphas seleccionados:
 - Requisistos: como grupo consideramos que es importante finalizar este alpha para finalizar esa rama, donde necesitamos el feedback del cliente
                - Medidas concretas y operacionales: Reunirnos con el cliente para recibir feedback sobre el software e ir corrigiendo iterativante los 
                 requerimientos no cumplidos hasta este punto
