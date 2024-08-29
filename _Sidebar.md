@@ -13,7 +13,7 @@
 
 [Servicios](Servicios)
 
-[Resultados Finales](Resultados-finales)
+[Resultados Finales](Resultados-finales-2024‐1)
 
 ## Instalacion
 [Stack de desarrollo](Stack-de-desarrollo)
