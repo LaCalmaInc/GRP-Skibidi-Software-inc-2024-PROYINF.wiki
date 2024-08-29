@@ -29,7 +29,7 @@
 
 * Alphas seleccionados:
 - Requisistos: como grupo consideramos que es importante finalizar este alpha para finalizar esa rama, donde necesitamos el feedback del cliente
-- Medidas concretas y operacionales: Reunirnos con el cliente para recibir feedback sobre el software e ir corrigiendo iterativante los requerimientos no cumplidos hasta este punto
+-- Medidas concretas y operacionales: Reunirnos con el cliente para recibir feedback sobre el software e ir corrigiendo iterativante los requerimientos no cumplidos hasta este punto
 - 
 
 
