@@ -3,4 +3,4 @@
 
 ## Diagrama de contexto
 
-![diagrama contexto (1)](https://github.com/LaCalmaInc/GRP-Analysis-Enjoyers-2024-PROYINF/assets/91389965/845a21a0-3d63-4eee-9a10-64c069ce143e)
+![diagrama contexto](https://github.com/user-attachments/assets/42fc340f-98c3-49cf-bfd1-f91655e70f0b)
