@@ -1,7 +1,7 @@
 ## Objetivos principales actualizados 2024-2
 - Se mantiene la intención de seguir los objetivos que nos planteamos el semestre anterior.
 - Realizar al menos 3 de las 5 características que quedan por desarrollar para que sea mas completa la aplicación.
-- Hacer un sistema de registro de usuarios para que les permita interactuar con la aplicación.
+- Hacer un sistema de registro de usuarios para que les permita interactuar con la aplicación con mas personalización.
 
 ## Criterios de Éxito actualizados 2024-2
 - Se mantienen los criterios del semestre pasado.
