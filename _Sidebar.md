@@ -1,5 +1,4 @@
 ## Hitos 2024-1
-[Objetivos y criterios de éxito](Objetivos-y-Criterios-de-Éxito)
 
 
 [Concepto de interfaz](Concepto-de-interfaz)
@@ -19,6 +18,8 @@
 [Autoevaluación del proyecto basada en SEMAT](Autoevaluación-del-estado-del-proyecto-(SEMAT)-y-Alphas-prioritarios)
 
 [Análisis de Riesgos](Análisis-de-Riesgos)
+
+[Objetivos y criterios de éxito](Objetivos-y-Criterios-de-Éxito)
 
 [Actores relevantes y diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
 
