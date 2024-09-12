@@ -24,3 +24,5 @@
 [Actores relevantes y diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
 
 [Modelo de dominio](Modelo-de-dominio)
+
+[Proceso descrito por cliente](Proceso-descrito-por-cliente)
