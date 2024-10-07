@@ -26,3 +26,5 @@
 [Modelo de dominio](Modelo-de-dominio)
 
 [Planning Poker](Planning-Poker)
+
+[HU Prioridades](HU-Prioridades)
