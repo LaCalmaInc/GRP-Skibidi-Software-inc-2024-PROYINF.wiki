@@ -28,3 +28,5 @@
 [Planning Poker](Planning-Poker)
 
 [HU Prioridades y Descomposición](HU-Prioridades)
+
+[Tabla casos de pruebas](Tabla-casos-de-pruebas)
