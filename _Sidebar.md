@@ -27,4 +27,4 @@
 
 [Planning Poker](Planning-Poker)
 
-[HU Prioridades](HU-Prioridades)
+[HU Prioridades y Descomposición](HU-Prioridades)
