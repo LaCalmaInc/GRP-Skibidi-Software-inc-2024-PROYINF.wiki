@@ -11,3 +11,4 @@ Welcome to the GRP-Analysis-Enjoyers-2024-PROYINF wiki!
 * [Resultados Finales 2024-1](Resultados-finales-2024‐1)
 * [Autoevaluación del proyecto basada en SEMAT y Alphas prioritarios](Autoevaluación-del-estado-del-proyecto-(SEMAT)-y-Alphas-prioritarios)
 * [Análisis de Riesgos](Análisis-de-Riesgos)
+* [Tabla casos de pruebas](Tabla-casos-de-pruebas)
