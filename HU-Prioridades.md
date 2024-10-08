@@ -11,3 +11,6 @@ ______________________
 ![Gráfico Diagrama de Flujo Dinámico Celeste](https://github.com/user-attachments/assets/384e3d19-f799-4593-b89f-c64a862cc0ed)
  
 ______________________
+
+
+# TRABAJO REALIZADO SE ENCUENTRA EN LA SECCIÓN DE HISTORIAS DE USUARIO
