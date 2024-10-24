@@ -10,3 +10,7 @@ El diseño del software se basa en la implementación de microservicios en la qu
 
 3. "Necesidad de que el software no sea un ejecutable y pueda ejecutarse en diversas plataformas": El cliente necesita que el software pueda ejecutarse en diversas plataformas sin depender de un ejecutable. Nuestro diseño se basa en el uso de aplicaciones web desarrolladas con tecnologías estándar (HTML, CSS, JavaScript), lo que permite que el software se ejecute directamente en navegadores sin instalaciones adicionales. Además, la arquitectura REST implementada en el backend asegura una comunicación eficiente entre el frontend y el servidor, mientras que la ejecución en la nube garantiza que el software esté disponible desde cualquier dispositivo con conexión a internet.
 
+# Trade-offs
+
+_Rendimiento y Seguridad_ : Dado que se espera un sistema seguro, es necesario sacrificar parte del rendimiento para procesar estas nuevas capas. Desde el otro lado, preocuparnos mas por el rendimiento podría implicar menor seguridad. El riesgo erradica en la posibilidad de un ingreso no autorizado, se podrían exponer datos médicos y/o de pacientes.
+
