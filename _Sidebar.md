@@ -35,4 +35,6 @@
 
 [Nueva Estimación (Planning Poker)](Nueva-Estimación-(Planning-Poker))
 
+[Pruebas de carga](Pruebas-de-carga)
+
 
