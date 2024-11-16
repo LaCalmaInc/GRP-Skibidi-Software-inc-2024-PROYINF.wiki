@@ -1,8 +1,8 @@
-Prueba 1: Operacion GET a la pagina de login
+- Prueba 1: Operacion GET a la pagina de login
 
-Prueba 2: Operacion GET a la pagina principal
+- Prueba 2: Operacion GET a la pagina principal
 
-Prueba 3: Operacion POST al recurso de carga de archivos
+- Prueba 3: Operacion POST al recurso de carga de archivos
 
 La prueba realizada fue la numero 1
 
