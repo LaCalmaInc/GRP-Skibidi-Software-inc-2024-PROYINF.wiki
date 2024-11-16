@@ -7,8 +7,8 @@
   - Se espera que el tiempo de respuesta sea menor a un segundo
 
 - Prueba 3: Operacion POST al recurso de carga de archivos
- - Se haran 100 solicitudes en 30 segundos al endpoint de la carga de archivos dicom, se espera que responda con subida exitosa (codigo 302) 
- - Se espera que el tiempo de respuesta sea menor a un segundo
+  - Se haran 100 solicitudes en 30 segundos al endpoint de la carga de archivos dicom, se espera que responda con subida exitosa (codigo 302) 
+  - Se espera que el tiempo de respuesta sea menor a un segundo
 
 La prueba realizada fue la numero 1, este es su grafico de de tiempo de respuesta promedio:
 
