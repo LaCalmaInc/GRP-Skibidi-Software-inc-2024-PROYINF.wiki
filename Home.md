@@ -15,4 +15,5 @@ Welcome to the GRP-Analysis-Enjoyers-2024-PROYINF wiki!
 * [Evaluación de Arquitectura](Concerns)
 * [Iteracion HU's](Iteracion-HU's)
 * [Concerns](Concerns)
+* [](Nueva estimacion)
 * [Pruebas de carga](Pruebas-de-carga)
