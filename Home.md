@@ -14,3 +14,4 @@ Welcome to the GRP-Analysis-Enjoyers-2024-PROYINF wiki!
 * [Tabla casos de pruebas](Tabla-casos-de-pruebas)
 * [Evaluación de Arquitectura](Concerns)
 * [Iteracion HU's](Iteracion-HU's)
+* [Concerns](Concerns)
