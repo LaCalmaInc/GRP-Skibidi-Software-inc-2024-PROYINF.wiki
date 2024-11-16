@@ -1,14 +1,14 @@
 - Prueba 1: Operacion GET a la pagina de login
-  - Se haran 100 solicitudes en 30 segundos al endpoint del login para que retorne el html de este recurso (codigo 200)
-  - Se espera que el tiempo de respuesta sea menor a un segundo
+  - Se haran 100 solicitudes en 30 segundos al endpoint del login para que retorne el html de este recurso (codigo 200).
+  - Se espera que el tiempo de respuesta sea menor a un segundo.
 
 - Prueba 2: Operacion GET a la pagina principal
-  - Se haran 100 solicitudes en 30 segundos al endpoint de la pargina principal para que retorne el html de este recurso (codigo 200)
-  - Se espera que el tiempo de respuesta sea menor a un segundo
+  - Se haran 100 solicitudes en 30 segundos al endpoint de la pargina principal para que retorne el html de este recurso (codigo 200).
+  - Se espera que el tiempo de respuesta sea menor a un segundo.
 
 - Prueba 3: Operacion POST al recurso de carga de archivos
-  - Se haran 100 solicitudes en 30 segundos al endpoint de la carga de archivos dicom, se espera que responda con subida exitosa (codigo 302) 
-  - Se espera que el tiempo de respuesta sea menor a un segundo
+  - Se haran 100 solicitudes en 30 segundos al endpoint de la carga de archivos dicom, se espera que responda con subida exitosa (codigo 302).
+  - Se espera que el tiempo de respuesta sea menor a un segundo.
 
 La prueba realizada fue la numero 1, este es su grafico de de tiempo de respuesta promedio:
 
