@@ -32,3 +32,7 @@
 [Tabla casos de pruebas](Tabla-casos-de-pruebas)
 
 [Iteracion HU's](Iteracion-HU's)
+
+[Nueva Estimación (Planning Poker)](Nueva-Estimación-(Planning-Poker))
+
+
