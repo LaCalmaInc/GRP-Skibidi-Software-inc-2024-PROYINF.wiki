@@ -19,3 +19,4 @@ Como se puede ver, durante toda la prueba el endpoint respondió en un tiempo me
 Cabe destacar que se probó con una mayor cantidad de solicitudes, el numero máximo de solicitudes donde el endpoint se comporta de manera correcta es 1000, para el orden de 10000 solicitudes empiezan a existir retrasos en las respuestas.
 
 El archivo se encuentra en el Git de la aplicación con nombre "testing.jmx"
+![image](https://github.com/user-attachments/assets/9dfd3206-7945-416b-86e1-f02589be3e8b)
