@@ -17,4 +17,5 @@ La prueba realizada fue la numero 1, este es su grafico de de tiempo de respuest
 Como se puede ver, durante toda la prueba el endpoint respondió en un tiempo menor a 5 milisegundos, por lo cual alcanza el resultado esperado.
 
 Cabe destacar que se probó con una mayor cantidad de solicitudes, el numero máximo de solicitudes donde el endpoint se comporta de manera correcta es 1000, para el orden de 10000 solicitudes empiezan a existir retrasos en las respuestas.
+
 El archivo se encuentra en el Git de la aplicación con nombre "testing.jmx"
