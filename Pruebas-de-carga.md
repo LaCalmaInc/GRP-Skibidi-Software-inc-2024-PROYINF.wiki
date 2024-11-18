@@ -1,5 +1,5 @@
 - Prueba 1: Operacion GET a la pagina de login
-  - Se harán 100 solicitudes en 30 segundos al endpoint del login para que retorne el html de este recurso (código 200).
+  - Se harán 100 solicitudes en 1 segundos al endpoint del login para que retorne el html de este recurso (código 200).
   - Se espera que el tiempo de respuesta sea menor a un segundo.
 
 - Prueba 2: Operacion GET al buscador de visualización
